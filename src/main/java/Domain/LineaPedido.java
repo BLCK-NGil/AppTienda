@@ -1,22 +1,55 @@
 package Domain;
 //Class Created
+
+import java.util.Objects;
 public class LineaPedido {
+
+  //Adding Atributes
     private Producto producto;
     private Integer cantidad;
     private Double precioUnitario;
-    public LineaPedido() {}
-    public LineaPedido(Producto producto, Integer cantidad) {
-        this.producto = producto;
-        this.cantidad = cantidad;
-        this.precioUnitario = producto.getPrecio();
+
+    //Calling constructor
+    public LineaPedido(){
+
     }
-    public Producto getProducto() { return producto; }
-    public void setProducto(Producto producto) { this.producto = producto; }
-    public Integer getCantidad() { return cantidad; }
-    public void setCantidad(Integer cantidad) { this.cantidad = cantidad; }
-    public Double getPrecioUnitario() { return precioUnitario; }
-    public void setPrecioUnitario(Double precioUnitario) { this.precioUnitario = precioUnitario; }
-    public Double calcularSubtotal() {
-        return this.cantidad * this.precioUnitario;
+
+    //After research, it's better to use setter to apply validations
+
+    public LineaPedido(Producto producto, Integer cantidad, Double precioUnitario) {
+        setProducto(producto);
+        setCantidad(cantidad);
+        setPrecioUnitario(precioUnitario);
+    }
+//Getter and Setters
+
+
+    public Producto getProducto() {
+        return producto;
+    }
+
+    public void setProducto(Producto producto) {
+        this.producto = producto;
+    }
+
+    public Integer getCantidad() {
+        return cantidad;
+    }
+
+    public void setCantidad(Integer cantidad) {
+        this.cantidad = cantidad;
+    }
+
+    public Double getPrecioUnitario() {
+        return precioUnitario;
+    }
+
+    public void setPrecioUnitario(Double precioUnitario) {
+        this.precioUnitario = precioUnitario;
+    }
+
+    //Method
+    public  Double calcularSubtotal(){
+        return  cantidad*precioUnitario;
     }
 }
