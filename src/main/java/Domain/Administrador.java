@@ -1,25 +1,45 @@
 package Domain;
-
+//Class Created
 public class Administrador extends User{
-}
+    //Will add the other Atributes part solely of this class
+    //Using Encapsulation to protect the information of the Atributes that are here
+    private String codigoEmpleado;
+    private String departamento;
 
-public class LineaPedido {
-    private Producto producto;
-    private Integer cantidad;
-    private Double precioUnitario;
-    public LineaPedido() {}
-    public LineaPedido(Producto producto, Integer cantidad) {
-        this.producto = producto;
-        this.cantidad = cantidad;
-        this.precioUnitario = producto.getPrecio();
+
+    public Administrador(Integer id,
+                         String name,
+                         String lastName,
+                         String phone,
+                         String password,
+                         String codigoEmpleado,
+                         String departamento)
+    {
+
+        super(id, name, lastName, phone, password);
+        this.codigoEmpleado = codigoEmpleado;
+        this.departamento = departamento;
+
     }
-    public Producto getProducto() { return producto; }
-    public void setProducto(Producto producto) { this.producto = producto; }
-    public Integer getCantidad() { return cantidad; }
-    public void setCantidad(Integer cantidad) { this.cantidad = cantidad; }
-    public Double getPrecioUnitario() { return precioUnitario; }
-    public void setPrecioUnitario(Double precioUnitario) { this.precioUnitario = precioUnitario; }
-    public Double calcularSubtotal() {
-        return this.cantidad * this.precioUnitario;
+    // Will now add Getters and Setters to control de Data
+    public String getCodigoEmpleado() {
+        return codigoEmpleado;
     }
+
+    public String getDepartamento() {
+        return departamento;
+    }
+    public void setDepartamento(String departamento) {
+        this.departamento = departamento;
+    }
+
+    //Now I'm going to add the Behavioral Methods
+
+
+
+
+
+
+
+
 }

@@ -1,5 +1,5 @@
 package Domain;
-
+//Class Created
 public class LineaPedido {
     private Producto producto;
     private Integer cantidad;
