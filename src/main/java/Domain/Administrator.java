@@ -1,13 +1,13 @@
 package Domain;
 //Class Created
-public class Administrador extends User{
+public class Administrator extends User{
     //Will add the other Atributes part solely of this class
     //Using Encapsulation to protect the information of the Atributes that are here
     private String codigoEmpleado;
     private String departamento;
 
 
-    public Administrador(Integer id,
+    public Administrator(Integer id,
                          String name,
                          String lastName,
                          String phone,

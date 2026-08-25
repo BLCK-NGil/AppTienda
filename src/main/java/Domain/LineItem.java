@@ -1,8 +1,7 @@
 package Domain;
 //Class Created
 
-import java.util.Objects;
-public class LineaPedido {
+public class LineItem {
 
   //Adding Atributes
     private Producto producto;
@@ -10,13 +9,13 @@ public class LineaPedido {
     private Double precioUnitario;
 
     //Calling constructor
-    public LineaPedido(){
+    public LineItem(){
 
     }
 
     //After research, it's better to use setter to apply validations
 
-    public LineaPedido(Producto producto, Integer cantidad, Double precioUnitario) {
+    public LineItem(Producto producto, Integer cantidad, Double precioUnitario) {
         setProducto(producto);
         setCantidad(cantidad);
         setPrecioUnitario(precioUnitario);
