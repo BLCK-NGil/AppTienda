@@ -33,7 +33,18 @@ public class Administrador extends User{
         this.departamento = departamento;
     }
 
-    //Now I'm going to add the Behavioral Methods
+    //Now I'm going to add the Behavioral Methods(This is actually a PlaceHolder as it won't work without databases and
+    // the other assets needed)
+    public boolean agregarProducto(Producto producto) {
+
+        if (producto == null) {
+            System.out.println("Error, no se puede agregar un producto nulo o vacío");
+        }
+
+        System.out.println("Producto '" + producto.getName() + "'agregado por el admin: " + this.getName()
+
+
+        );
 
 
 
